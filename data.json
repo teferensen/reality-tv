@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T20:20:33+00:00",
+ "updated": "2026-11-29T20:42:22+00:00",
  "problems": [],
  "shows": [
   {
@@ -20567,8 +20567,8 @@
        "number": 4,
        "name": "A Historic Divide",
        "airdate": "2026-12-03",
-       "airstamp": "2026-12-04T02:00:00+00:00",
-       "airtime": "21:00",
+       "airstamp": "2026-12-04T01:00:00+00:00",
+       "airtime": "20:00",
        "type": "regular"
       },
       {
@@ -25544,14 +25544,6 @@
        "type": "regular"
       }
      ]
-    },
-    {
-     "number": 24,
-     "name": "",
-     "premiere": null,
-     "end": null,
-     "episode_order": null,
-     "episodes": []
     }
    ]
   },
@@ -38680,14 +38672,6 @@
        "type": "regular"
       }
      ]
-    },
-    {
-     "number": 26,
-     "name": "",
-     "premiere": null,
-     "end": null,
-     "episode_order": null,
-     "episodes": []
     }
    ]
   },
@@ -41389,14 +41373,6 @@
        "type": "regular"
       }
      ]
-    },
-    {
-     "number": 17,
-     "name": "",
-     "premiere": null,
-     "end": null,
-     "episode_order": null,
-     "episodes": []
     }
    ]
   },
