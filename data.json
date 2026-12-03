@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T11:00:37+00:00",
+ "updated": "2026-12-03T15:09:25+00:00",
  "problems": [],
  "shows": [
   {
@@ -5601,7 +5601,7 @@
      "number": 16,
      "name": "",
      "premiere": "2026-09-08",
-     "end": "2026-12-22",
+     "end": "2027-01-12",
      "episode_order": null,
      "episodes": [
       {
@@ -5721,6 +5721,30 @@
        "name": "TBA",
        "airdate": "2026-12-22",
        "airstamp": "2026-12-23T01:00:00+00:00",
+       "airtime": "20:00",
+       "type": "regular"
+      },
+      {
+       "number": 16,
+       "name": "TBA",
+       "airdate": "2026-12-29",
+       "airstamp": "2026-12-30T01:00:00+00:00",
+       "airtime": "20:00",
+       "type": "regular"
+      },
+      {
+       "number": 17,
+       "name": "Reunion Part 1",
+       "airdate": "2027-01-05",
+       "airstamp": "2027-01-06T01:00:00+00:00",
+       "airtime": "20:00",
+       "type": "regular"
+      },
+      {
+       "number": 18,
+       "name": "Reunion Part 2",
+       "airdate": "2027-01-12",
+       "airstamp": "2027-01-13T01:00:00+00:00",
        "airtime": "20:00",
        "type": "regular"
       }
