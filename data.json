@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T15:09:25+00:00",
+ "updated": "2026-12-04T21:00:18+00:00",
  "problems": [],
  "shows": [
   {
@@ -18373,7 +18373,7 @@
       },
       {
        "number": 14,
-       "name": "TBA",
+       "name": "Roast Redux",
        "airdate": "2026-12-16",
        "airstamp": "2026-12-17T01:00:00+00:00",
        "airtime": "20:00",
@@ -30488,7 +30488,7 @@
       },
       {
        "number": 10,
-       "name": "Episode 10",
+       "name": "Pretty in Pink-ish",
        "airdate": "2026-12-06",
        "airstamp": "2026-12-07T01:00:00+00:00",
        "airtime": "20:00",
@@ -38565,7 +38565,7 @@
      "name": "25 Seasons of Fire",
      "premiere": "2026-09-24",
      "end": "2027-02-11",
-     "episode_order": null,
+     "episode_order": 16,
      "episodes": [
       {
        "number": 1,
@@ -38658,21 +38658,13 @@
       {
        "number": 12,
        "name": "TBA",
-       "airdate": "2026-12-17",
-       "airstamp": "2026-12-18T01:00:00+00:00",
-       "airtime": "20:00",
-       "type": "regular"
-      },
-      {
-       "number": 13,
-       "name": "TBA",
        "airdate": "2027-01-14",
        "airstamp": "2027-01-15T01:00:00+00:00",
        "airtime": "20:00",
        "type": "regular"
       },
       {
-       "number": 14,
+       "number": 13,
        "name": "TBA",
        "airdate": "2027-01-21",
        "airstamp": "2027-01-22T01:00:00+00:00",
@@ -38680,7 +38672,7 @@
        "type": "regular"
       },
       {
-       "number": 15,
+       "number": 14,
        "name": "TBA",
        "airdate": "2027-01-28",
        "airstamp": "2027-01-29T01:00:00+00:00",
@@ -38688,18 +38680,35 @@
        "type": "regular"
       },
       {
-       "number": 16,
+       "number": 15,
        "name": "TBA",
        "airdate": "2027-02-04",
-       "airstamp": "2027-02-05T02:00:00+00:00",
-       "airtime": "21:00",
+       "airstamp": "2027-02-05T01:00:00+00:00",
+       "airtime": "20:00",
        "type": "regular"
       },
       {
-       "number": 17,
+       "number": 16,
        "name": "TBA",
        "airdate": "2027-02-11",
-       "airstamp": "2027-02-12T01:00:00+00:00",
+       "airstamp": "2027-02-12T02:00:00+00:00",
+       "airtime": "21:00",
+       "type": "regular"
+      }
+     ]
+    },
+    {
+     "number": 26,
+     "name": "",
+     "premiere": null,
+     "end": null,
+     "episode_order": null,
+     "episodes": [
+      {
+       "number": 1,
+       "name": "TBA",
+       "airdate": null,
+       "airstamp": null,
        "airtime": "20:00",
        "type": "regular"
       }
@@ -53729,10 +53738,19 @@
     {
      "number": 19,
      "name": "",
-     "premiere": null,
-     "end": null,
+     "premiere": "2026-12-03",
+     "end": "2027-01-08",
      "episode_order": null,
-     "episodes": []
+     "episodes": [
+      {
+       "number": 1,
+       "name": "TBA",
+       "airdate": "2027-01-08",
+       "airstamp": "2027-01-09T01:00:00+00:00",
+       "airtime": "20:00",
+       "type": "regular"
+      }
+     ]
     },
     {
      "number": 20,
