@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T20:42:19+00:00",
+ "updated": "2026-12-06T20:44:19+00:00",
  "problems": [],
  "shows": [
   {
@@ -42069,7 +42069,7 @@
      "number": 6,
      "name": "",
      "premiere": "2027-02-18",
-     "end": "2027-02-18",
+     "end": "2027-03-04",
      "episode_order": null,
      "episodes": [
       {
@@ -42077,6 +42077,22 @@
        "name": "TBA",
        "airdate": "2027-02-18",
        "airstamp": "2027-02-19T01:00:00+00:00",
+       "airtime": "20:00",
+       "type": "regular"
+      },
+      {
+       "number": 2,
+       "name": "TBA",
+       "airdate": "2027-02-25",
+       "airstamp": "2027-02-26T01:00:00+00:00",
+       "airtime": "20:00",
+       "type": "regular"
+      },
+      {
+       "number": 3,
+       "name": "TBA",
+       "airdate": "2027-03-04",
+       "airstamp": "2027-03-05T01:00:00+00:00",
        "airtime": "20:00",
        "type": "regular"
       }
@@ -51555,7 +51571,7 @@
    "channel": "MTV",
    "streaming": false,
    "status": "Running",
-   "image": "https://static.tvmaze.com/uploads/images/medium_portrait/607/1517980.jpg",
+   "image": "https://static.tvmaze.com/uploads/images/medium_portrait/655/1639904.jpg",
    "seasons": [
     {
      "number": 1,
