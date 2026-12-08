@@ -1,22 +1,6 @@
 {
- "updated": "2026-12-08T02:37:24+00:00",
- "problems": [
-  "The Real Housewives of Orange County: Gave up on https://api.tvmaze.com/shows/846?embed%5B%5D=seasons&embed%5B%5D=episodes",
-  "The Real Housewives of Atlanta: Gave up on https://api.tvmaze.com/shows/597?embed%5B%5D=seasons&embed%5B%5D=episodes",
-  "The Real Housewives of New Jersey: Gave up on https://api.tvmaze.com/shows/521?embed%5B%5D=seasons&embed%5B%5D=episodes",
-  "The Real Housewives of D.C.: Gave up on https://api.tvmaze.com/shows/15368?embed%5B%5D=seasons&embed%5B%5D=episodes",
-  "The Real Housewives of Miami: Gave up on https://api.tvmaze.com/shows/5493?embed%5B%5D=seasons&embed%5B%5D=episodes",
-  "The Real Housewives of Dallas: Gave up on https://api.tvmaze.com/shows/14239?embed%5B%5D=seasons&embed%5B%5D=episodes",
-  "The Real Housewives of Dubai: Gave up on https://api.tvmaze.com/shows/61377?embed%5B%5D=seasons&embed%5B%5D=episodes",
-  "The Real Housewives of Rhode Island: Gave up on https://api.tvmaze.com/shows/88426?embed%5B%5D=seasons&embed%5B%5D=episodes",
-  "The Real Housewives Ultimate Girls Trip: Gave up on https://api.tvmaze.com/shows/59007?embed%5B%5D=seasons&embed%5B%5D=episodes",
-  "Southern Hospitality: Gave up on https://api.tvmaze.com/shows/64702?embed%5B%5D=seasons&embed%5B%5D=episodes",
-  "Summer House: Gave up on https://api.tvmaze.com/shows/23583?embed%5B%5D=seasons&embed%5B%5D=episodes",
-  "Below Deck Sailing Yacht: Gave up on https://api.tvmaze.com/shows/45485?embed%5B%5D=seasons&embed%5B%5D=episodes",
-  "Below Deck Adventure: Gave up on https://api.tvmaze.com/shows/57041?embed%5B%5D=seasons&embed%5B%5D=episodes",
-  "The Secret Lives of Mormon Wives: Orange County: Gave up on https://api.tvmaze.com/shows/94768?embed%5B%5D=seasons&embed%5B%5D=episodes",
-  "Love Island: Gave up on https://api.tvmaze.com/shows/42289?embed%5B%5D=seasons&embed%5B%5D=episodes"
- ],
+ "updated": "2026-12-08T23:39:21+00:00",
+ "problems": [],
  "shows": [
   {
    "name": "The Real Housewives of Orange County",
@@ -20629,7 +20613,7 @@
       },
       {
        "number": 6,
-       "name": "TBA",
+       "name": "Draggin' a Wagon",
        "airdate": "2026-12-17",
        "airstamp": "2026-12-18T02:00:00+00:00",
        "airtime": "21:00",
@@ -30427,7 +30411,7 @@
      "number": 8,
      "name": "",
      "premiere": "2026-10-04",
-     "end": "2026-12-20",
+     "end": "2027-01-17",
      "episode_order": null,
      "episodes": [
       {
@@ -30523,6 +30507,38 @@
        "name": "Episode 12",
        "airdate": "2026-12-20",
        "airstamp": "2026-12-21T01:00:00+00:00",
+       "airtime": "20:00",
+       "type": "regular"
+      },
+      {
+       "number": 13,
+       "name": "Episode 13",
+       "airdate": "2026-12-27",
+       "airstamp": "2026-12-28T01:00:00+00:00",
+       "airtime": "20:00",
+       "type": "regular"
+      },
+      {
+       "number": 14,
+       "name": "Episode 14",
+       "airdate": "2027-01-03",
+       "airstamp": "2027-01-04T01:00:00+00:00",
+       "airtime": "20:00",
+       "type": "regular"
+      },
+      {
+       "number": 15,
+       "name": "Episode 15",
+       "airdate": "2027-01-10",
+       "airstamp": "2027-01-11T01:00:00+00:00",
+       "airtime": "20:00",
+       "type": "regular"
+      },
+      {
+       "number": 16,
+       "name": "Episode 16",
+       "airdate": "2027-01-17",
+       "airstamp": "2027-01-18T01:00:00+00:00",
        "airtime": "20:00",
        "type": "regular"
       }
@@ -41438,14 +41454,6 @@
        "type": "regular"
       }
      ]
-    },
-    {
-     "number": 17,
-     "name": "",
-     "premiere": null,
-     "end": null,
-     "episode_order": null,
-     "episodes": []
     }
    ]
   },
