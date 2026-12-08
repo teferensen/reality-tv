@@ -1,6 +1,22 @@
 {
- "updated": "2026-12-06T20:44:19+00:00",
- "problems": [],
+ "updated": "2026-12-08T02:37:24+00:00",
+ "problems": [
+  "The Real Housewives of Orange County: Gave up on https://api.tvmaze.com/shows/846?embed%5B%5D=seasons&embed%5B%5D=episodes",
+  "The Real Housewives of Atlanta: Gave up on https://api.tvmaze.com/shows/597?embed%5B%5D=seasons&embed%5B%5D=episodes",
+  "The Real Housewives of New Jersey: Gave up on https://api.tvmaze.com/shows/521?embed%5B%5D=seasons&embed%5B%5D=episodes",
+  "The Real Housewives of D.C.: Gave up on https://api.tvmaze.com/shows/15368?embed%5B%5D=seasons&embed%5B%5D=episodes",
+  "The Real Housewives of Miami: Gave up on https://api.tvmaze.com/shows/5493?embed%5B%5D=seasons&embed%5B%5D=episodes",
+  "The Real Housewives of Dallas: Gave up on https://api.tvmaze.com/shows/14239?embed%5B%5D=seasons&embed%5B%5D=episodes",
+  "The Real Housewives of Dubai: Gave up on https://api.tvmaze.com/shows/61377?embed%5B%5D=seasons&embed%5B%5D=episodes",
+  "The Real Housewives of Rhode Island: Gave up on https://api.tvmaze.com/shows/88426?embed%5B%5D=seasons&embed%5B%5D=episodes",
+  "The Real Housewives Ultimate Girls Trip: Gave up on https://api.tvmaze.com/shows/59007?embed%5B%5D=seasons&embed%5B%5D=episodes",
+  "Southern Hospitality: Gave up on https://api.tvmaze.com/shows/64702?embed%5B%5D=seasons&embed%5B%5D=episodes",
+  "Summer House: Gave up on https://api.tvmaze.com/shows/23583?embed%5B%5D=seasons&embed%5B%5D=episodes",
+  "Below Deck Sailing Yacht: Gave up on https://api.tvmaze.com/shows/45485?embed%5B%5D=seasons&embed%5B%5D=episodes",
+  "Below Deck Adventure: Gave up on https://api.tvmaze.com/shows/57041?embed%5B%5D=seasons&embed%5B%5D=episodes",
+  "The Secret Lives of Mormon Wives: Orange County: Gave up on https://api.tvmaze.com/shows/94768?embed%5B%5D=seasons&embed%5B%5D=episodes",
+  "Love Island: Gave up on https://api.tvmaze.com/shows/42289?embed%5B%5D=seasons&embed%5B%5D=episodes"
+ ],
  "shows": [
   {
    "name": "The Real Housewives of Orange County",
@@ -16599,7 +16615,7 @@
       },
       {
        "number": 11,
-       "name": "Glitch Please",
+       "name": "Glitch, Please",
        "airdate": "2026-12-20",
        "airstamp": "2026-12-21T01:00:00+00:00",
        "airtime": "20:00",
