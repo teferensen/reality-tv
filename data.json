@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T23:39:21+00:00",
+ "updated": "2026-12-10T03:21:55+00:00",
  "problems": [],
  "shows": [
   {
@@ -20568,7 +20568,7 @@
      "number": 12,
      "name": "",
      "premiere": "2026-11-12",
-     "end": "2026-12-17",
+     "end": "2027-01-07",
      "episode_order": null,
      "episodes": [
       {
@@ -20615,8 +20615,32 @@
        "number": 6,
        "name": "Draggin' a Wagon",
        "airdate": "2026-12-17",
-       "airstamp": "2026-12-18T02:00:00+00:00",
-       "airtime": "21:00",
+       "airstamp": "2026-12-18T01:00:00+00:00",
+       "airtime": "20:00",
+       "type": "regular"
+      },
+      {
+       "number": 7,
+       "name": "TBA",
+       "airdate": "2026-12-24",
+       "airstamp": "2026-12-25T01:00:00+00:00",
+       "airtime": "20:00",
+       "type": "regular"
+      },
+      {
+       "number": 8,
+       "name": "TBA",
+       "airdate": "2026-12-31",
+       "airstamp": "2027-01-01T01:00:00+00:00",
+       "airtime": "20:00",
+       "type": "regular"
+      },
+      {
+       "number": 9,
+       "name": "TBA",
+       "airdate": "2027-01-07",
+       "airstamp": "2027-01-08T01:00:00+00:00",
+       "airtime": "20:00",
        "type": "regular"
       }
      ]
@@ -41454,6 +41478,14 @@
        "type": "regular"
       }
      ]
+    },
+    {
+     "number": 17,
+     "name": "",
+     "premiere": null,
+     "end": null,
+     "episode_order": null,
+     "episodes": []
     }
    ]
   },
