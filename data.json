@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T03:21:55+00:00",
+ "updated": "2026-12-11T05:59:27+00:00",
  "problems": [],
  "shows": [
   {
@@ -41478,14 +41478,6 @@
        "type": "regular"
       }
      ]
-    },
-    {
-     "number": 17,
-     "name": "",
-     "premiere": null,
-     "end": null,
-     "episode_order": null,
-     "episodes": []
     }
    ]
   },
