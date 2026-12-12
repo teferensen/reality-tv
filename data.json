@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T05:59:27+00:00",
+ "updated": "2026-12-12T05:59:06+00:00",
  "problems": [],
  "shows": [
   {
@@ -5710,7 +5710,7 @@
       },
       {
        "number": 14,
-       "name": "TBA",
+       "name": "The Princess and the Private Plane",
        "airdate": "2026-12-15",
        "airstamp": "2026-12-16T01:00:00+00:00",
        "airtime": "20:00",
@@ -16514,7 +16514,7 @@
      "number": 11,
      "name": "",
      "premiere": "2026-10-11",
-     "end": "2026-12-20",
+     "end": "2026-12-27",
      "episode_order": null,
      "episodes": [
       {
@@ -16602,6 +16602,14 @@
        "name": "Glitch, Please",
        "airdate": "2026-12-20",
        "airstamp": "2026-12-21T01:00:00+00:00",
+       "airtime": "20:00",
+       "type": "regular"
+      },
+      {
+       "number": 12,
+       "name": "London Calling",
+       "airdate": "2026-12-27",
+       "airstamp": "2026-12-28T01:00:00+00:00",
        "airtime": "20:00",
        "type": "regular"
       }
