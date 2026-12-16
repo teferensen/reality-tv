@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T10:11:24+00:00",
+ "updated": "2026-12-16T06:00:49+00:00",
  "problems": [],
  "shows": [
   {
@@ -32197,7 +32197,7 @@
      "number": 13,
      "name": "",
      "premiere": "2026-10-12",
-     "end": "2026-12-28",
+     "end": "2027-01-04",
      "episode_order": null,
      "episodes": [
       {
@@ -32293,6 +32293,14 @@
        "name": "Baddies on Deck",
        "airdate": "2026-12-28",
        "airstamp": "2026-12-29T01:00:00+00:00",
+       "airtime": "20:00",
+       "type": "regular"
+      },
+      {
+       "number": 13,
+       "name": "Grill or Be Grilled",
+       "airdate": "2027-01-04",
+       "airstamp": "2027-01-05T01:00:00+00:00",
        "airtime": "20:00",
        "type": "regular"
       }
