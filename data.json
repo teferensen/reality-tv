@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T06:00:49+00:00",
+ "updated": "2026-12-16T21:15:01+00:00",
  "problems": [],
  "shows": [
   {
@@ -16514,7 +16514,7 @@
      "number": 11,
      "name": "",
      "premiere": "2026-10-11",
-     "end": "2026-12-27",
+     "end": "2027-01-03",
      "episode_order": null,
      "episodes": [
       {
@@ -16610,6 +16610,14 @@
        "name": "London Calling",
        "airdate": "2026-12-27",
        "airstamp": "2026-12-28T01:00:00+00:00",
+       "airtime": "20:00",
+       "type": "regular"
+      },
+      {
+       "number": 13,
+       "name": "Cry Me a River Thames",
+       "airdate": "2027-01-03",
+       "airstamp": "2027-01-04T01:00:00+00:00",
        "airtime": "20:00",
        "type": "regular"
       }
@@ -25608,6 +25616,14 @@
        "type": "regular"
       }
      ]
+    },
+    {
+     "number": 24,
+     "name": "",
+     "premiere": null,
+     "end": null,
+     "episode_order": null,
+     "episodes": []
     }
    ]
   },
@@ -30536,7 +30552,7 @@
       },
       {
        "number": 12,
-       "name": "Episode 12",
+       "name": "Dude, Where's My Phone?",
        "airdate": "2026-12-20",
        "airstamp": "2026-12-21T01:00:00+00:00",
        "airtime": "20:00",
@@ -41501,6 +41517,14 @@
        "type": "regular"
       }
      ]
+    },
+    {
+     "number": 17,
+     "name": "",
+     "premiere": null,
+     "end": null,
+     "episode_order": null,
+     "episodes": []
     }
    ]
   },
