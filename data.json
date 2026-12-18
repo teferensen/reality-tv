@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T17:58:37+00:00",
+ "updated": "2026-12-18T17:46:32+00:00",
  "problems": [],
  "shows": [
   {
@@ -25616,14 +25616,6 @@
        "type": "regular"
       }
      ]
-    },
-    {
-     "number": 24,
-     "name": "",
-     "premiere": null,
-     "end": null,
-     "episode_order": null,
-     "episodes": []
     }
    ]
   },
@@ -32213,8 +32205,8 @@
      "number": 13,
      "name": "",
      "premiere": "2026-10-12",
-     "end": "2027-01-04",
-     "episode_order": null,
+     "end": "2027-01-25",
+     "episode_order": 16,
      "episodes": [
       {
        "number": 1,
@@ -32317,6 +32309,30 @@
        "name": "Grill or Be Grilled",
        "airdate": "2027-01-04",
        "airstamp": "2027-01-05T01:00:00+00:00",
+       "airtime": "20:00",
+       "type": "regular"
+      },
+      {
+       "number": 14,
+       "name": "TBA",
+       "airdate": "2027-01-11",
+       "airstamp": "2027-01-12T01:00:00+00:00",
+       "airtime": "20:00",
+       "type": "regular"
+      },
+      {
+       "number": 15,
+       "name": "TBA",
+       "airdate": "2027-01-18",
+       "airstamp": "2027-01-19T01:00:00+00:00",
+       "airtime": "20:00",
+       "type": "regular"
+      },
+      {
+       "number": 18,
+       "name": "TBA",
+       "airdate": "2027-01-25",
+       "airstamp": "2027-01-26T01:00:00+00:00",
        "airtime": "20:00",
        "type": "regular"
       }
@@ -41517,14 +41533,6 @@
        "type": "regular"
       }
      ]
-    },
-    {
-     "number": 17,
-     "name": "",
-     "premiere": null,
-     "end": null,
-     "episode_order": null,
-     "episodes": []
     }
    ]
   },
@@ -44418,14 +44426,6 @@
        "type": "regular"
       }
      ]
-    },
-    {
-     "number": 7,
-     "name": "New Blood",
-     "premiere": null,
-     "end": null,
-     "episode_order": null,
-     "episodes": []
     }
    ]
   },
