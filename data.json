@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T17:46:32+00:00",
+ "updated": "2026-12-19T17:13:07+00:00",
  "problems": [],
  "shows": [
   {
@@ -10962,15 +10962,15 @@
     {
      "number": 15,
      "name": "",
-     "premiere": "2026-12-17",
-     "end": "2026-12-17",
+     "premiere": "2027-01-19",
+     "end": "2027-01-19",
      "episode_order": null,
      "episodes": [
       {
        "number": 1,
        "name": "Episode 1",
-       "airdate": "2026-12-17",
-       "airstamp": "2026-12-18T01:00:00+00:00",
+       "airdate": "2027-01-19",
+       "airstamp": "2027-01-20T01:00:00+00:00",
        "airtime": "20:00",
        "type": "regular"
       }
