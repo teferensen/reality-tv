@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T17:25:44+00:00",
+ "updated": "2026-12-21T21:10:49+00:00",
  "problems": [],
  "shows": [
   {
@@ -20592,7 +20592,7 @@
      "number": 12,
      "name": "",
      "premiere": "2026-11-12",
-     "end": "2027-01-07",
+     "end": "2027-01-14",
      "episode_order": null,
      "episodes": [
       {
@@ -20664,6 +20664,14 @@
        "name": "TBA",
        "airdate": "2027-01-07",
        "airstamp": "2027-01-08T01:00:00+00:00",
+       "airtime": "20:00",
+       "type": "regular"
+      },
+      {
+       "number": 10,
+       "name": "TBA",
+       "airdate": "2027-01-14",
+       "airstamp": "2027-01-15T01:00:00+00:00",
        "airtime": "20:00",
        "type": "regular"
       }
