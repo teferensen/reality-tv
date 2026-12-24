@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T19:09:41+00:00",
+ "updated": "2026-12-24T18:57:44+00:00",
  "problems": [],
  "shows": [
   {
@@ -16514,7 +16514,7 @@
      "number": 11,
      "name": "",
      "premiere": "2026-10-11",
-     "end": "2027-01-03",
+     "end": "2027-01-10",
      "episode_order": null,
      "episodes": [
       {
@@ -16608,16 +16608,16 @@
       {
        "number": 12,
        "name": "London Calling",
-       "airdate": "2026-12-27",
-       "airstamp": "2026-12-28T01:00:00+00:00",
+       "airdate": "2027-01-03",
+       "airstamp": "2027-01-04T01:00:00+00:00",
        "airtime": "20:00",
        "type": "regular"
       },
       {
        "number": 13,
        "name": "Cry Me a River Thames",
-       "airdate": "2027-01-03",
-       "airstamp": "2027-01-04T01:00:00+00:00",
+       "airdate": "2027-01-10",
+       "airstamp": "2027-01-11T01:00:00+00:00",
        "airtime": "20:00",
        "type": "regular"
       }
@@ -20592,7 +20592,7 @@
      "number": 12,
      "name": "",
      "premiere": "2026-11-12",
-     "end": "2027-01-14",
+     "end": "2027-01-28",
      "episode_order": null,
      "episodes": [
       {
@@ -20645,33 +20645,33 @@
       },
       {
        "number": 7,
-       "name": "TBA",
-       "airdate": "2026-12-24",
-       "airstamp": "2026-12-25T01:00:00+00:00",
-       "airtime": "20:00",
-       "type": "regular"
-      },
-      {
-       "number": 8,
-       "name": "TBA",
-       "airdate": "2026-12-31",
-       "airstamp": "2027-01-01T01:00:00+00:00",
-       "airtime": "20:00",
-       "type": "regular"
-      },
-      {
-       "number": 9,
-       "name": "TBA",
+       "name": "Something Old, Something New",
        "airdate": "2027-01-07",
        "airstamp": "2027-01-08T01:00:00+00:00",
        "airtime": "20:00",
        "type": "regular"
       },
       {
-       "number": 10,
+       "number": 8,
        "name": "TBA",
        "airdate": "2027-01-14",
        "airstamp": "2027-01-15T01:00:00+00:00",
+       "airtime": "20:00",
+       "type": "regular"
+      },
+      {
+       "number": 9,
+       "name": "TBA",
+       "airdate": "2027-01-21",
+       "airstamp": "2027-01-22T01:00:00+00:00",
+       "airtime": "20:00",
+       "type": "regular"
+      },
+      {
+       "number": 10,
+       "name": "TBA",
+       "airdate": "2027-01-28",
+       "airstamp": "2027-01-29T01:00:00+00:00",
        "airtime": "20:00",
        "type": "regular"
       }
