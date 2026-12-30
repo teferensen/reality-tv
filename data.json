@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T20:10:55+00:00",
+ "updated": "2026-12-30T23:50:13+00:00",
  "problems": [],
  "shows": [
   {
@@ -5601,7 +5601,7 @@
      "number": 16,
      "name": "",
      "premiere": "2026-09-08",
-     "end": "2027-01-12",
+     "end": "2027-01-19",
      "episode_order": null,
      "episodes": [
       {
@@ -5745,6 +5745,14 @@
        "name": "Reunion Part 2",
        "airdate": "2027-01-12",
        "airstamp": "2027-01-13T01:00:00+00:00",
+       "airtime": "20:00",
+       "type": "regular"
+      },
+      {
+       "number": 19,
+       "name": "Reunion Part 3",
+       "airdate": "2027-01-19",
+       "airstamp": "2027-01-20T01:00:00+00:00",
        "airtime": "20:00",
        "type": "regular"
       }
@@ -18405,6 +18413,14 @@
       },
       {
        "number": 16,
+       "name": "750",
+       "airdate": "2026-12-30",
+       "airstamp": "2026-12-31T01:00:00+00:00",
+       "airtime": "20:00",
+       "type": "regular"
+      },
+      {
+       "number": 17,
        "name": "A Prom to Remember",
        "airdate": "2027-01-06",
        "airstamp": "2027-01-07T01:00:00+00:00",
@@ -53899,7 +53915,7 @@
      "number": 19,
      "name": "",
      "premiere": "2026-12-03",
-     "end": "2027-01-08",
+     "end": "2027-01-15",
      "episode_order": null,
      "episodes": [
       {
@@ -53907,6 +53923,14 @@
        "name": "The Pit Stop - Everyone Is Watching",
        "airdate": "2027-01-08",
        "airstamp": "2027-01-09T01:00:00+00:00",
+       "airtime": "20:00",
+       "type": "regular"
+      },
+      {
+       "number": 2,
+       "name": "Talent-Paruza",
+       "airdate": "2027-01-15",
+       "airstamp": "2027-01-16T01:00:00+00:00",
        "airtime": "20:00",
        "type": "regular"
       }
