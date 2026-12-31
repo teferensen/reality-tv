@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T23:50:13+00:00",
+ "updated": "2026-12-31T19:59:48+00:00",
  "problems": [],
  "shows": [
   {
@@ -18288,7 +18288,7 @@
      "number": 7,
      "name": "",
      "premiere": "2026-09-16",
-     "end": "2027-01-06",
+     "end": "2027-01-13",
      "episode_order": null,
      "episodes": [
       {
@@ -18413,17 +18413,17 @@
       },
       {
        "number": 16,
-       "name": "750",
-       "airdate": "2026-12-30",
-       "airstamp": "2026-12-31T01:00:00+00:00",
+       "name": "A Prom To Remember",
+       "airdate": "2027-01-06",
+       "airstamp": "2027-01-07T01:00:00+00:00",
        "airtime": "20:00",
        "type": "regular"
       },
       {
        "number": 17,
-       "name": "A Prom to Remember",
-       "airdate": "2027-01-06",
-       "airstamp": "2027-01-07T01:00:00+00:00",
+       "name": "TBA",
+       "airdate": "2027-01-13",
+       "airstamp": "2027-01-14T01:00:00+00:00",
        "airtime": "20:00",
        "type": "regular"
       }
